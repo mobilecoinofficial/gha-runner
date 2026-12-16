@@ -1,4 +1,4 @@
-FROM ghcr.io/actions/actions-runner:2.339.0
+FROM ghcr.io/actions/actions-runner:2.339.1
 
 USER root
 
